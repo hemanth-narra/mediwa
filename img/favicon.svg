@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="8" fill="#B81D24"/>
+  <polygon points="0,0 16,0 8,64 0,64" fill="#8C1118"/>
+  <rect x="12" y="47" width="40" height="2" fill="#FAF8F4" opacity="0.85"/>
+  <text x="34" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="20" letter-spacing="1" fill="#FAF8F4">MRH</text>
+</svg>
